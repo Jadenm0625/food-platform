@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Food Creator Platform</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+
+</head>
+
+<body>
+
+<div class="topbar">
+
+<div class="social">
+
+<a href="#" id="youtubeLink">YouTube</a> <a href="#" id="facebookLink">Facebook</a> <a href="#" id="tiktokLink">TikTok</a>
+
+</div>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+<header>
+
+<h1>🔥 Food Creator Platform</h1>
+<p>Videos • Gallery • Seasonings</p>
+
+</header>
+
+<section>
+
+<h2>Latest Food Videos</h2>
+
+<div id="videoContainer" class="video-grid"></div>
+
+</section>
+
+<section>
+
+<h2>Food Gallery</h2>
+
+<div id="galleryContainer" class="gallery"></div>
+
+</section>
+
+<section>
+
+<h2>Seasonings & Recipes</h2>
+
+<div id="seasoningContainer"></div>
+
+</section>
+
+<section id="adminPanel" class="admin">
+
+<h2>Admin Dashboard</h2>
+
+<div class="admin-box">
+
+<h3>Add Video</h3>
+
+<input id="videoURL" placeholder="YouTube Link">
+<button onclick="addVideo()">Add Video</button>
+
+</div>
+
+<div class="admin-box">
+
+<h3>Upload Food Photo</h3>
+
+<input type="file" id="photoUpload">
+<button onclick="uploadPhoto()">Upload Photo</button>
+
+</div>
+
+<div class="admin-box">
+
+<h3>Add Seasoning Recipe</h3>
+
+<input id="seasonName" placeholder="Seasoning Name">
+
+<textarea id="ingredients" placeholder="Ingredients"></textarea>
+
+<textarea id="directions" placeholder="Directions"></textarea>
+
+<button onclick="addSeasoning()">Add Recipe</button>
+
+</div>
+
+</section>
+
+<script src="firebase.js"></script>
+
+<script src="app.js"></script>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
